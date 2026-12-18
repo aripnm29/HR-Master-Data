@@ -1,0 +1,22 @@
+# Local Python environment and generated files
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local database and database sidecars
+db.sqlite3
+db.sqlite3-*
+
+# Environment secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# User uploads and collected static files
+media/
+staticfiles/
+
+# Editor / operating system files
+.DS_Store
+.idea/
+.vscode/
